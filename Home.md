@@ -1,4 +1,4 @@
 Welcome to the Zettelkasten wiki!
 
 # Menus
-## [[File menu|FileMenu]]
+## [[File menu|File Menu]]

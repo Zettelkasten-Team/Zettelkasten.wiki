@@ -1,0 +1,1 @@
+* [cannot determine location of JVM #243](https://github.com/sjPlot/Zettelkasten/issues/243)

@@ -1,4 +1,4 @@
-#File menu
+# File menu
 
 ![File menu picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FileMenu.png)
 

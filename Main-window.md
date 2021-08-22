@@ -1,8 +1,11 @@
 #File menu
+
 ![File menu picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FileMenu.png)
 
 ## New note
+
 Keyboard shortcut: `Ctrl-N`
+
 This option opens the [[New entry]] dialog box for creating a new note. This note is inserted numerically next in the note database regardless of what note is 
 
 ## Create new file

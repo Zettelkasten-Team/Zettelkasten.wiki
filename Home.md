@@ -9,3 +9,5 @@ Launch the .jar or .exe file downloaded as noted in the [[acquisition section|Ho
 
 # [[Main window]]
 ## [[Main window file menu|Main window#File menu]]
+
+## [[Main window preferences menu|Preferences]]

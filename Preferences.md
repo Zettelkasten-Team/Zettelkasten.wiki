@@ -24,7 +24,9 @@ Currently Sea Glass is broken and will cause immediate crashing on launch. Follo
 ![Fonts picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontsColoursFonts.png)
 
 A variety of customizations are available for the text used throughout the program. From the dropdown the current settings for each text type in terms of size and emphasis are shown. The user can select a text type to alter from the dropdown, and the color swatch directly to the right of the dropdown will change to show the current color for the selected font. To the right of the color swatch is a button which can be clicked to bring up a box for selecting a font, size, and emphasis to be used for the selected text along with a preview:
-![Font options picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontsColoursFontOptions.png)
+
+![Font options picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursFontOptions.png)
+
 To the right of the font options button is a button which can be clicked to bring up a box for color options.
 
 **Swatches**

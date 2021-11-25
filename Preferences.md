@@ -4,6 +4,7 @@ Preferences are available by navigating to Zettelkasten>Preferences.
 ![Appearance picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/PreferencesAppearance.png)
 ## Look and Feel
 These are the available themes:
+
 **Metal**
 ![Metal theme picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/ThemeMetal.png)
 **Nimbus**

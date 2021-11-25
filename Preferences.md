@@ -48,3 +48,35 @@ To the right of the font options button is a button which can be clicked to brin
 **CMYK**
 
 ![Font color CMYK picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursFontColorCMYK.png)
+
+Here is a picture reflecting the color changes in the notes pane of the main window:
+
+![Font color CMYK picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursNoteColor.png)
+
+From top to bottom in the picture here are the names of the color options as seen in the picture:
+* Note headline (Periwinkle)
+* Note title (Red)
+* Mainfont (Light blue)
+* Quotations (This color seems to be ignored and instead uses the color for Mainfont. This may be a bug. See [Issue 395](https://github.com/Zettelkasten-Team/Zettelkasten/issues/395))
+* Source code (Peach)
+* Appendix title, applying to both the visible text "Remarks" and "Authors" (Brown) (This color is the Note equivalent of Desktop items header in the outliner)
+* Remarks (Yellow)
+* Authors (Light green)
+
+Here is a picture reflecting the colors changes in the outliner window:
+
+![Font color CMYK picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursOutlinerColor.png)
+
+From top to bottom in the picture here are the names of the color options as seen in the picture:
+* Desktop header, applying to both visible text "testfirstbullet" and "References" (Orange)
+* Note title (The color for Note title seems to be ignored and instead uses the color for Mainfont. This may be a bug. See [Issue 395](https://github.com/Zettelkasten-Team/Zettelkasten/issues/395))
+* Mainfont (Light blue)
+* Quotations (This color seems to be ignored and instead uses the color for Mainfont. This may be a bug. See [Issue 395](https://github.com/Zettelkasten-Team/Zettelkasten/issues/395))
+* Source code (Peach)
+* Desktop items header, applying to both the visible text "Remarks" and "Authors" (Blue) (This color is the Outliner equivalent of Appendix title in a note)
+* Desktop items, applying to both the visible text "A test remark." and "A test author name" (Green)
+* Note title (Red)
+* Header 1 (Pink)
+* Header 2 (Purple)
+* Mainfont applies to all subsections from there
+* Desktop comment, applying to the comments on the left of the outline (Light pink)

@@ -51,7 +51,7 @@ To the right of the font options button is a button which can be clicked to brin
 
 Here is a picture reflecting the color changes in the notes pane of the main window:
 
-![Font color CMYK picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursNoteColor.png)
+![Font color note picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursNoteColors.png)
 
 From top to bottom in the picture here are the names of the color options as seen in the picture:
 * Note headline (Periwinkle)
@@ -65,7 +65,7 @@ From top to bottom in the picture here are the names of the color options as see
 
 Here is a picture reflecting the colors changes in the outliner window:
 
-![Font color CMYK picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursOutlinerColor.png)
+![Font color outliner picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursOutlinerColors.png)
 
 From top to bottom in the picture here are the names of the color options as seen in the picture:
 * Desktop header, applying to both visible text "testfirstbullet" and "References" (Orange)

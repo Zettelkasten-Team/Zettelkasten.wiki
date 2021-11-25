@@ -28,12 +28,21 @@ A variety of customizations are available for the text used throughout the progr
 To the right of the font options button is a button which can be clicked to bring up a box for color options.
 
 **Swatches**
+
 ![Font color swatches picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursFontColorSwatches.png)
+
 **HSV**
+
 ![Font color HSV picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursFontColorHSV.png)
+
 **HSL**
+
 ![Font color HSL picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursFontColorHSL.png)
+
 **RGB**
+
 ![Font color RGB picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursFontColorRGB.png)
+
 **CMYK**
+
 ![Font color CMYK picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursFontColorCMYK.png)

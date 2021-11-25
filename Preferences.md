@@ -80,3 +80,24 @@ From top to bottom in the picture here are the names of the color options as see
 * Header 2 (Purple)
 * Mainfont applies to all subsections from there
 * Desktop comment, applying to the comments on the left of the outline (Light pink)
+
+## Other color attributes
+![Font color other picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursOther.png)
+
+Similar to the previous section, the user can select an item to customize from the dropdown with the corresponding color swatch to the right, and to the right of that is a button to change the color.
+
+Here is a picture reflecting the color changes in the notes pane of the main window:
+
+![Font color other note picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FontColoursOtherNote.png)
+
+From top to bottom in the picture here are the names of the color options as seen in the picture, omitting colors explained in the above comments:
+* Backgroundcolor note heading (Salmon)
+* Backgroundcolor note content (Brown) (The similarly named "Backgroundcolor note area" does not seem to change anything. This may be a bug. See [Issue 395](https://github.com/Zettelkasten-Team/Zettelkasten/issues/395))
+* Background quotes (This color seems to be ignored. This may be a bug. See [Issue 395](https://github.com/Zettelkasten-Team/Zettelkasten/issues/395))
+* Backgroundcolor table heading (This color seems to be ignored. This may be a bug. See [Issue 395](https://github.com/Zettelkasten-Team/Zettelkasten/issues/395))
+* Backgroundcolor odd table rows (Yellow)
+* Backgroundcolor even table rows (Light green)
+* Textcolor hyperlinks (The visible text "Preferences") (Dark blue)
+* Textcolor manual links (The visible text "Next note link") (Blue)
+* Textcolor author footnotes (The visible text "1" in the visible text fully reading "Here is some more text(<sup>[1]</sup>).") (Green)
+* Backgroundcolor appendix (Pink)

@@ -26,7 +26,61 @@ Keyboard shortcut: `Ctrl-Shift-N`
 
 This option appears to operate identically to the Quick note (Ctrl-Alt-N) function. This may be a bug. See [Issue 399](https://github.com/Zettelkasten-Team/Zettelkasten/issues/399).
 
+## Open
 
+Keyboard shortcut: `Ctrl-O`
+
+This option prompts the user to select another ZKN3 database file for opening in the interface. Because this switches databases, it will prompt the user to save any pending changes in the currently opened database before opening the newly selected one.
+
+## Recent files
+
+This option provides a list of recently opened ZKN3 databases from which the user may select a file for opening.
+
+## Save
+
+Keyboard shortcut: `Ctrl-S`
+
+This option saves the currently opened database to disk. If the database was newly created, this will prompt the user for a file location to which it may be saved.
+
+## Save as
+
+Keyboard shortcut: `Ctrl-Shift-S`
+
+This option creates a copy of the currently opened database and prompts the user for a file location to which it may be saved. Afterwards, the program is set to use the newly made database file.
+
+## Create new outliner
+This option creates a new [[Outliner|Outliner]] and prompts the user for the new outline's name. If an outline is already open, after providing the new outline name the outliner window will switch to the new outline view.
 
 ## Create new file
 This option creates a new Zettelkasten database file. It will instantly switch to an empty interface, and will not allow the new database file to be saved until adding a change that needs to be saved.
+
+## Import
+![File import picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FileImport.png)
+
+Keyboard shortcut: `Ctrl-Shift-I`
+
+This option allows for importing notes from files. Different file types are available for import:
+
+![File import types picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FileImportTypes.png)
+
+## Export
+Keyboard shortcut: `Ctrl-Shift-E`
+
+This option allows for exporting notes to files. The user first receives a prompt asking whether to export all notes or selected notes given by numerical value, then is presented with the export options:
+
+![File export picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FileExport.png)
+
+As with the import option, different file types are available for export:
+
+![File export types picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FileExportTypes.png)
+
+## Information
+![File information picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FileInformation.png)
+
+This displays various statistics about the currently opened database file, the file's location, as well as allowing the user to set the folders for attachments and images.
+
+## Quit
+
+Keyboard shortcut: `Ctrl-Q`
+
+This will exit the program. If there is unsaved data, the user will be given a prompt as to whether or not they want to save the changes.

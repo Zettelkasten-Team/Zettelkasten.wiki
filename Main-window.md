@@ -1,5 +1,12 @@
-# File menu
+# Main window view
+![Main window picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindow.png)
+Top row: Menu options
 
+Next row: Buttons and search bar
+
+Left window pane: [[Note header|Notes#Note header]], Note title, Note content
+
+# File menu
 ![File menu picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FileMenu.png)
 
 ## New note
@@ -140,5 +147,28 @@ This option sets the first line of text in the note content as the title of the 
 
 Keyboard shortcut: `Ctrl-Alt-L`
 
-This option brings up a prompt for the user to enter the numbers of notes to add as cross references. These then appear in the [[note header|Notes#Note header]] area.
+This option brings up a prompt for the user to enter the numbers of notes to add as cross references. These then appear in the [[note header|Notes#Note header]] and [[Links|Notes#Links]] areas. If deleted notes are included in the range given to the prompt, a warning will alert the user that this is the case but will still include the numbers in the cross references.
 
+## Insert note sequences
+
+Keyboard shortcut: `Ctrl-Alt-I`
+
+This option brings up a prompt for the user to enter the numbers of notes to add as sequences. Each note will be shown as top level sequences, not with each note including nesting at a lower level from the preceding note. In the example shown below, notes 4,10-12 were submitted with Ctrl-Alt-I:
+
+![Edit menu insert note sequences picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/EditMenuInsertNoteSequences.png)
+
+## Add bookmark
+![Edit menu add bookmark picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/EditMenuAddBookmark.png)
+
+Keyboard shortcut: `Ctrl-B`
+
+This option brings up a prompt to add the currently displayed note in the main window to the bookmark list. This may be done once per note. The user will be given the ability to choose existing categories from a dropdown or add a new category which may then be selected. A comment may be added in the prompt for the bookmark.
+
+## Add to outliner
+
+Keyboard shortcut: `F9`
+
+This option adds the current note to an outliner-only clipboard and brings up the outliner, prompting the user to first select a location from the outline tree and then the paste function (`Ctrl-V`) may be called to insert the note.
+
+# Find menu
+## Find

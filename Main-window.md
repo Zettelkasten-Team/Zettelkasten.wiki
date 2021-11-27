@@ -84,3 +84,61 @@ This displays various statistics about the currently opened database file, the f
 Keyboard shortcut: `Ctrl-Q`
 
 This will exit the program. If there is unsaved data, the user will be given a prompt as to whether or not they want to save the changes.
+
+# Edit menu
+![Edit menu picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/EditMenu.png)
+
+## Edit note
+Keyboard shortcut: `Ctrl-E`
+
+This will bring up the [[Note entry|Notes]] window for the note currently displayed in the main window.
+
+## Remove note
+Keyboard shortcut: `Ctrl-Shift-Delete`
+
+This will bring up a prompt asking the user if they would like to delete the note currently displayed in the main window. Afterward the main window will display the numerically next note if available.
+
+## Remove keyword
+
+This will bring up a prompt asking the user if they would like to delete the keyword currently selected from the note currently displayed in the main window. Note that the same functionality is available using the Delete key.
+
+## Copy
+
+Keyboard shortcut: `Ctrl-C`
+
+## Copy (plain text)
+
+Keyboard shortcut: `Ctrl-Shift-C`
+
+## Paste
+
+Keyboard shortcut: `Ctrl-V`
+
+## Select all
+
+Keyboard shortcut: `Ctrl-A`
+
+## Add text selection to keywords
+
+Keyboard shortcut: `Ctrl-Shift-K`
+
+This option adds any text that is selected in the note area of the main window, including [[note header|Notes#Note header]], title, and content, to the keywords of the currently displayed note in the main window. Any special formatting or line breaks are stripped out for the keyword addition.
+
+## Set first line as title
+
+Keyboard shortcut: `Ctrl-Shift-U`
+
+This option sets the first line of text in the note content as the title of the currently displayed note in the main window. If a title already exists, it will be overwritten by the first line of text. Any special formatting will be stripped out for the title addition.
+
+## Set selection as title
+
+Keyboard shortcut: `Ctrl-Alt-U`
+
+This option sets the first line of text in the note content as the title of the currently displayed note in the main window. If a title already exists, it will be overwritten by the first line of text. Any special formatting or line breaks will be stripped out for the title addition.
+
+## Insert cross reference
+
+Keyboard shortcut: `Ctrl-Alt-L`
+
+This option brings up a prompt for the user to enter the numbers of notes to add as cross references. These then appear in the [[note header|Notes#Note header]] area.
+

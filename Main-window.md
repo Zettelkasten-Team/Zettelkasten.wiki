@@ -73,13 +73,7 @@ This option allows for importing notes from files. Different file types are avai
 ## Export
 Keyboard shortcut: `Ctrl-Shift-E`
 
-This option allows for exporting notes to files. The user first receives a prompt asking whether to export all notes or selected notes given by numerical value, then is presented with the export options:
-
-![File export picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FileExport.png)
-
-As with the import option, different file types are available for export:
-
-![File export types picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FileExportTypes.png)
+This option allows for [[exporting|Export]] notes to files. The user first receives a prompt asking whether to export all notes or selected notes given by numerical value.
 
 ## Information
 ![File information picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FileInformation.png)
@@ -263,13 +257,43 @@ When selecting a non-top-level item in a note sequence tree, this option is avai
 This option will bring up the search results for notes which serve as top-level notes in a note sequence.
 
 ## Export
-This option will bring up a prompt for the export the selected note and all sub-level notes.
+This option will bring up a prompt for the [[export|Exports]] of the selected note and all sub-level notes.
 
 ## Export as search results
-This option will bring up the search results containing the selected note and all sub-level notes.
+This option will bring up the [[search results|Search]] containing the selected note and all sub-level notes.
 
 ## Show note numbers
 This option will toggle the display of note numbers in the note sequence tree.
 
 ## Visible levels
 This option allows for the setting of whether to display all note sequence levels or truncate it to within a range of 1 to 5 levels.
+
+# Keywords menu
+![Keywords menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/KeywordsMenu.png)
+
+This menu appears at the end of the list of menus when the Keywords tab of the main window is active.
+
+# Authors menu
+![Authors menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/AuthorsMenu.png)
+
+This menu appears at the end of the list of menus when the Authors tab of the main window is active.
+
+# Titles menu
+![Titles menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/TitlesMenu.png)
+
+This menu appears at the end of the list of menus when the Titles tab of the main window is active.
+
+# Cluster menu
+![Cluster menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/ClusterMenu.png)
+
+This menu appears at the end of the list of menus when the Cluster tab of the main window is active.
+
+# Bookmarks menu
+![Bookmarks menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/BookmarksMenu.png)
+
+This menu appears at the end of the list of menus when the Bookmarks tab of the main window is active.
+
+# Attachments menu
+![Attachments menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/AttachmentsMenu.png)
+
+This menu appears at the end of the list of menus when the Attachments tab of the main window is active.

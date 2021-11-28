@@ -171,4 +171,26 @@ Keyboard shortcut: `F9`
 This option adds the current note to an outliner-only clipboard and brings up the outliner, prompting the user to first select a location from the outline tree and then the paste function (`Ctrl-V`) may be called to insert the note.
 
 # Find menu
+![Find menu picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FindMenu.png)
+
+
 ## Find
+![Find menu find picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FindMenuFind.png)
+
+This option allows the user to search through the note database (it will not search outline-only content). The search will bring up the results in a [[new window|Search]].
+
+## Replace
+![Find menu replace picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FindMenuReplace.png)
+
+This option allows the user to search through the note database to replace expressions (it will not search outline-only content). It will give a notification of the statistics of the replacement.
+
+## Notes
+![Find menu notes picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FindMenuNotes.png)
+
+This option allows the user to search through the note database according to the criteria selected. The search will bring up the results in a [[new window|Search]].
+
+## Note keywords
+![Find menu notes picture](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/FindMenuNotes.png)
+
+After selecting a keyword(s) from the note currently displayed in the main window, this option allows the user to search through the note database according to the criteria selected. The search will bring up the results in a [[new window|Search]].
+

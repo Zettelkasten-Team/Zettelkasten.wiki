@@ -194,3 +194,24 @@ This option allows the user to search through the note database according to the
 
 After selecting a keyword(s) from the note currently displayed in the main window, this option allows the user to search through the note database according to the criteria selected. The search will bring up the results in a [[new window|Search]].
 
+## Note navigation
+**Goto first note** Keyboard shortcut: `Ctrl-Shift-Minus`
+**Goto previous note** Keyboard shortcut: `Ctrl-Minus`
+**Displays the next note** Keyboard shortcut: `Ctrl-Plus`
+**Goto last note** Keyboard shortcut: `Ctrl-Shift-Plus`
+**Show random note** Keyboard shortcut: `Ctrl-Number Sign`
+**Show next note in history** Keyboard shortcut: `Alt-Left`
+**Show previous note in history** Keyboard shortcut: `Alt-Right`
+**Goto note** Keyboard shortcut: `Ctrl-G` (This one places the cursor in the note number box of the main window for user entry)
+
+# View menu
+![View menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/ViewMenu.png)
+
+## Main window tab focus
+**Links** Keyboard shortcut: `Ctrl-F1`
+**Links** Keyboard shortcut: `Ctrl-F1`
+**Links** Keyboard shortcut: `Ctrl-F1`
+**Links** Keyboard shortcut: `Ctrl-F1`
+**Links** Keyboard shortcut: `Ctrl-F1`
+**Links** Keyboard shortcut: `Ctrl-F1`
+**Links** Keyboard shortcut: `Ctrl-F1`

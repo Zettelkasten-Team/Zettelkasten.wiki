@@ -190,12 +190,19 @@ After selecting a keyword(s) from the note currently displayed in the main windo
 
 ## Note navigation
 **Goto first note** Keyboard shortcut: `Ctrl-Shift-Minus`
+
 **Goto previous note** Keyboard shortcut: `Ctrl-Minus`
+
 **Displays the next note** Keyboard shortcut: `Ctrl-Plus`
+
 **Goto last note** Keyboard shortcut: `Ctrl-Shift-Plus`
+
 **Show random note** Keyboard shortcut: `Ctrl-Number Sign`
+
 **Show next note in history** Keyboard shortcut: `Alt-Left`
+
 **Show previous note in history** Keyboard shortcut: `Alt-Right`
+
 **Goto note** Keyboard shortcut: `Ctrl-G` (This one places the cursor in the note number box of the main window for user entry)
 
 # View menu
@@ -203,12 +210,19 @@ After selecting a keyword(s) from the note currently displayed in the main windo
 
 ## Main window tab focus
 **Links** Keyboard shortcut: `Ctrl-F1`
+
 **Note sequences** Keyboard shortcut: `Ctrl-F2`
+
 **Keywords** Keyboard shortcut: `Ctrl-F3`
+
 **Authors** Keyboard shortcut: `Ctrl-F4`
+
 **Titles** Keyboard shortcut: `Ctrl-F5`
+
 **Keyword-Cluster** Keyboard shortcut: `Ctrl-F6`
+
 **Bookmarks** Keyboard shortcut: `Ctrl-F7`
+
 **Attachments** Keyboard shortcut: `Ctrl-F8`
 
 ## Display current note
@@ -230,7 +244,9 @@ Only one of each window type can be open at a given time.
 
 ## Bringing up windows
 **Searchresults** Keyboard shortcut: `F3`
+
 **Outliner** Keyboard shortcut: `F4`
+
 **Edit window** Keyboard shortcut: `F11` (Note that this window for editing a note must first be opened and in the background/minimized in order for this function to work)
 
 # Zettelkasten menu

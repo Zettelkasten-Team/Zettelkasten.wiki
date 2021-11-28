@@ -209,9 +209,67 @@ After selecting a keyword(s) from the note currently displayed in the main windo
 
 ## Main window tab focus
 **Links** Keyboard shortcut: `Ctrl-F1`
-**Links** Keyboard shortcut: `Ctrl-F1`
-**Links** Keyboard shortcut: `Ctrl-F1`
-**Links** Keyboard shortcut: `Ctrl-F1`
-**Links** Keyboard shortcut: `Ctrl-F1`
-**Links** Keyboard shortcut: `Ctrl-F1`
-**Links** Keyboard shortcut: `Ctrl-F1`
+**Note sequences** Keyboard shortcut: `Ctrl-F2`
+**Keywords** Keyboard shortcut: `Ctrl-F3`
+**Authors** Keyboard shortcut: `Ctrl-F4`
+**Titles** Keyboard shortcut: `Ctrl-F5`
+**Keyword-Cluster** Keyboard shortcut: `Ctrl-F6`
+**Bookmarks** Keyboard shortcut: `Ctrl-F7`
+**Attachments** Keyboard shortcut: `Ctrl-F8`
+
+## Display current note
+When a note is overlayed but not fully displayed, as when following a note in a note sequence with a single click, then this option will remove the overlay and again display the original note.
+
+## Highlighting in main window
+### Highlight keywords
+Keyboard shortcut: `F7`
+
+This seems to not do anything. This may be a bug. See [Issue 401](https://github.com/Zettelkasten-Team/Zettelkasten/issues/401).
+
+### Highlight coded paragraphs
+When text is [[associated with a keyword|Notes#Keywords]], this option when toggled on will highlight the text in the main window note content view when the corresponding keyword is selected from the list. This may glitch and not allow disabling of the highlighting until the program is restarted. See [Issue 401](https://github.com/Zettelkasten-Team/Zettelkasten/issues/401).
+
+# Window menu
+![Window menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/WindowMenu.png)
+
+Only one of each window type can be open at a given time.
+
+## Bringing up windows
+**Searchresults** Keyboard shortcut: `F3`
+**Outliner** Keyboard shortcut: `F4`
+**Edit window** Keyboard shortcut: `F11` (Note that this window for editing a note must first be opened and in the background/minimized in order for this function to work)
+
+# Zettelkasten menu
+![Zettelkasten menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/ZettelkastenMenu.png)
+
+# Note sequences menu
+![Note sequences menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/NoteSequencesMenu.png)
+
+This menu appears at the end of the list of menus when the Note Sequences tab of the main window is active.
+
+## Remove
+When selecting a non-top-level item in a note sequence tree, this option is available and will allow the user to remove the branch and all sub-levels branching from it.
+
+## Add cross reference
+When selecting a non-top-level item in a note sequence tree, this option is available and will allow the user to add the note selected as a cross reference in the original note's header.
+
+## Add bookmarks
+When selecting a non-top-level item in a note sequence tree, this option is available and will allow the user to add the note selected as a bookmark. As a bookmark can only be added once to the bookmarks list, if the selected note is chosen to be added to the bookmarks but already exists as a bookmark, the addition will not change the preexisting bookmark neither in category nor in comment.
+
+## Add to outliner
+When selecting a non-top-level item in a note sequence tree, this option is available and will allow the user to add the note selected to the outliner. A prompt will ask the user to select the location at which the note should be inserted.
+
+## Find origins of note sequences
+This option will bring up the search results for notes which serve as top-level notes in a note sequence.
+
+## Export
+This option will bring up a prompt for the export the selected note and all sub-level notes.
+
+## Export as search results
+This option will bring up the search results containing the selected note and all sub-level notes.
+
+## Show note numbers
+This option will toggle the display of note numbers in the note sequence tree.
+
+## Visible levels
+This option allows for the setting of whether to display all note sequence levels or truncate it to within a range of 1 to 5 levels.

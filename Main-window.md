@@ -313,3 +313,39 @@ This menu appears at the end of the list of menus when the Bookmarks tab of the 
 ![Attachments menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/AttachmentsMenu.png)
 
 This menu appears at the end of the list of menus when the Attachments tab of the main window is active.
+
+# Buttons bar
+![Buttons bar](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowButtons.png)
+
+# Notes pane
+![Notes pane](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowNotesPane.png)
+
+# Keywords pane
+![Keywords pane](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowKeywordsPane.png)
+
+# Links tab
+![Links tab](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowLinksTab.png)
+
+# Note sequences tab
+![Note sequences tab](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowNoteSequencesTab.png)
+
+# Keywords tab
+![Keywords tab](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowKeywordsTab.png)
+
+# Authors tab
+![Authors tab](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowAuthorsTab.png)
+
+# Titles tab
+![Titles tab](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowTitlesTab.png)
+
+# Cluster tab
+![Cluster tab](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowClusterTab.png)
+
+# Bookmarks tab
+![Bookmarks tab](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowBookmarksTab.png)
+
+# Attachments tab
+![Attachments tab](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowAttachmentsTab.png)
+
+# Bottom buttons
+![Bottom buttons](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowButtonsBottom.png)

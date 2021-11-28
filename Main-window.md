@@ -350,6 +350,10 @@ The lower pane shows explicit cross reference links made by the user. It does no
 # Cluster tab
 ![Cluster tab](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowClusterTab.png)
 
+This area shows how keywords from all notes in the database intersect, regardless of which note is currently displayed in the main window. Every keyword is shown as a top level entry, and below it are all keywords ever present in the same note with the selected keyword. To work only with keywords present in the note currently displayed in the main window, there is a toggle at the bottom of the Cluster tab. This seems to be glitched with showing duplicate top-level entries. See [Issue 405](https://github.com/Zettelkasten-Team/Zettelkasten/issues/405).
+
+Currently it seems this is not automatically repopulated when new keywords are added, and needs to be manually repopulated by restarting the program or toggling the Note's cluster-keywords only option. This may be a bug. See [Issue 402](https://github.com/Zettelkasten-Team/Zettelkasten/issues/402).
+
 # Bookmarks tab
 ![Bookmarks tab](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowBookmarksTab.png)
 

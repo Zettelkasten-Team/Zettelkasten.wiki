@@ -252,6 +252,11 @@ Only one of each window type can be open at a given time.
 # Zettelkasten menu
 ![Zettelkasten menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/ZettelkastenMenu.png)
 
+# Links menu
+![Links menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/LinksMenu.png)
+
+Currently this menu only appears when a keyword-based link is included in a note. This may be a bug. See [Issue 404](https://github.com/Zettelkasten-Team/Zettelkasten/issues/404).
+
 # Note sequences menu
 ![Note sequences menu](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/NoteSequencesMenu.png)
 
@@ -325,6 +330,10 @@ This menu appears at the end of the list of menus when the Attachments tab of th
 
 # Links tab
 ![Links tab](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowLinksTab.png)
+
+The upper pane shows links based on keyword overlap. When nonzero, the percentage of keywords of the note currently displayed in the main window that are found in every other note in the database is calculated and displayed as the Relevance metric. These links are made automatically by the program.
+
+The lower pane shows explicit cross reference links made by the user. It does not include note sequence connections.
 
 # Note sequences tab
 ![Note sequences tab](https://github.com/Jdogzz/ZettelkastenWikiResources/blob/master/MainWindowNoteSequencesTab.png)

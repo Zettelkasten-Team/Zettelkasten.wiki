@@ -1,0 +1,1 @@
+If you didn't find what you are looking for, please create an [Issue](https://github.com/Zettelkasten-Team/Zettelkasten/issues) or start a [Discussion](https://github.com/Zettelkasten-Team/Zettelkasten/discussions) about it.

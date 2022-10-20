@@ -1,4 +1,4 @@
-* [Zettelkasten Wiki Homepage](https://github.com/Zettelkasten-Team/Zettelkasten/wiki/Home
+* [Zettelkasten Wiki Homepage](https://github.com/Zettelkasten-Team/Zettelkasten/wiki/Home)
 * [Exports](https://github.com/Zettelkasten-Team/Zettelkasten/wiki/Exports)
 * [Keyboard Shortcuts](https://github.com/Zettelkasten-Team/Zettelkasten/wiki/Keyboard-Shortcuts)
 * [Main window](https://github.com/Zettelkasten-Team/Zettelkasten/wiki/Main-window)

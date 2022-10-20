@@ -12,4 +12,4 @@ Visit the [Releases page](https://github.com/Zettelkasten-Team/Zettelkasten/rele
 
 ## Windows
 
-Launch the .jar or .exe file downloaded as instructed in the [[acquisition section|Home#Obtaining program]]. More than one instance can be launched simultaneously.
+Launch the .jar or .exe file downloaded as instructed in the [[Obtaining the Zettelkasten program section above|Home#Obtaining the Zettelkasten program]]. More than one instance can be launched simultaneously.

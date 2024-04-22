@@ -1,1 +1,1 @@
-If you didn't find what you are looking for, add it to the Wiki. See also [Discussions](https://github.com/Zettelkasten-Team/Zettelkasten/discussions) about it.
+If you didn't find what you are looking for, add it to the Wiki. See also [Discussions](https://github.com/Zettelkasten-Team/Zettelkasten/discussions).

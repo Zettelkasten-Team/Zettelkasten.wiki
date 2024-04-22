@@ -2,7 +2,7 @@ Welcome to the Zettelkasten Wiki!
 
 Here you can find content about the Zettelkasten program. Feel free to browse the sidebar with the available content.
 
-If you didn't find what you are looking for, please create an [Issue](https://github.com/Zettelkasten-Team/Zettelkasten/issues) or start a [Discussion](https://github.com/Zettelkasten-Team/Zettelkasten/discussions) about it.
+If you didn't find what you are looking for, add it to the Wiki. See also [Discussions](https://github.com/Zettelkasten-Team/Zettelkasten/discussions).
 
 # Obtaining the Zettelkasten program
 

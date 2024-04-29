@@ -1,4 +1,4 @@
-Welcome to the Zettelkasten Wiki! 
+Welcome to a Zettelkasten Wiki! 
 
 Here you can find content about the Zettelkasten program. Feel free to browse the sidebar with the available content.
 

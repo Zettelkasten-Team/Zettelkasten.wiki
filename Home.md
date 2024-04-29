@@ -1,6 +1,6 @@
 Welcome to a Zettelkasten Wiki! 
 
-Here you can find content about the Zettelkasten program. Feel free to browse the sidebar with the available content.
+Here you can find and add content about the Zettelkasten program. Feel free to browse the sidebar with the available content.
 
 If you didn't find what you are looking for, add it to the Wiki. See also [Discussions](https://github.com/Zettelkasten-Team/Zettelkasten/discussions).
 
